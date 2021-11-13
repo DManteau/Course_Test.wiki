@@ -19,7 +19,9 @@ The cat weight vs the snow density
 --- | --- | ---
 | Depth in snow | **to the knees** | to the mane |
 
-<a href=https://www.youtube.com/watch?v=3uS9QRolx1o/style="width":100%
+<div align="left">
+<a href="https://www.youtube.com/watch?v=9OYLGGkNWzw">
+  <img src="https://img.youtube.com/vi/9OYLGGkNWzw/0.jpg" style="width:100%;">
 </a>
 </div>
 
